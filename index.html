@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selfcare Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay">
+    <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+      <div class="panel-header">
+        <div class="panel-title" id="panel-title">Selfcare Info</div>
+        <button class="dismiss" aria-label="Close panel" onclick="dismissPanel()">×</button>
+      </div>
+
+      <div class="panel-body">
+        <div>
+          <label for="name">Selfcare Name</label>
+          <input id="name" type="text" placeholder="Enter a name" value="Player" />
+        </div>
+
+        <div class="grid-two">
+          <label class="checkbox"><input type="checkbox" checked /> <span>Bypass Admin</span></label>
+          <label class="checkbox"><input type="checkbox" checked /> <span>Disable Weapon recoil</span></label>
+          <label class="checkbox"><input type="checkbox" checked /> <span>Player Invincibility</span></label>
+          <label class="checkbox"><input type="checkbox" /> <span>Allow Whitelisted Weapons</span></label>
+          <label class="checkbox"><input type="checkbox" /> <span>Allow whitelisted skin and weapons</span></label>
+          <label class="checkbox"><input type="checkbox" checked /> <span>Enable speed limit</span></label>
+        </div>
+
+        <div>
+          <label for="speed">Speed Limit (MPH)</label>
+          <select id="speed">
+            <option>65</option>
+            <option selected>30</option>
+            <option>15</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="note">Selfcare Text</label>
+          <textarea id="note" placeholder="Notes...">Player will be put on leave.</textarea>
+          <div class="hint">Use this to add a short note for the player.</div>
+        </div>
+      </div>
+
+      <div class="panel-footer">
+        <button class="btn btn-secondary" onclick="dismissPanel()">Cancel</button>
+        <button class="btn btn-primary" onclick="confirmPanel()">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
